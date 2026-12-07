@@ -27,13 +27,13 @@ footer{margin-top:28px;font-size:12px;color:var(--mute);text-align:center;line-h
 </style></head><body><div class="wrap">
 <div class="hero"><div class="h"></div><h1>집사가 찾아본 냥이 템</h1><p>영상 댓글에 나온 단어로 찾아보세요</p></div>
 <div class="ad">[광고] 이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</div>
-<div class="search"><input id="q" type="search" placeholder="댓글에 나온 단어로 검색 (예: 두더지)" autocomplete="off"></div>
+<div class="search"><input id="q" type="search" placeholder="댓글에 나온 단어로 검색 (예: 나도)" autocomplete="off"></div>
 <div class="found" id="found"></div>
 <div class="grid" id="grid"></div>
 <footer>이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.<br>상품 정보·가격은 쿠팡에서 확인해 주세요.</footer>
 </div>
 <script>
-const ITEMS=[];
+const ITEMS=[{"title": "3D 빔프로젝터 장난감", "keyword": "나도", "link": "https://link.coupang.com/a/jhGMUCMa0y", "theme": "", "img": "img/2.jpg"}];
 const norm=s=>(s||"").toLowerCase().replace(/[\s'"‘’“”#.,!?~]/g,"");
 const grid=document.getElementById("grid"),q=document.getElementById("q"),found=document.getElementById("found");
 function card(it,hit){const a=document.createElement("a");a.className="item"+(hit?" hit":"");a.href=it.link;a.rel="nofollow sponsored noopener";
