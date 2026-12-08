@@ -4,15 +4,7 @@ const DATA = {
  "pet": {
   "page": "https://pets.ddalkkagi.click/pet/",
   "fallback": "찾으시는 상품은 프로필 링크에서 검색해 보세요 👉 https://pets.ddalkkagi.click/pet/",
-  "items": [
-   {
-    "keyword": "나도",
-    "title": "3D 빔프로젝터 장난감",
-    "link": "https://link.coupang.com/a/jhGMUCMa0y",
-    "no": "01",
-    "message": "요청하신 3D 빔프로젝터 장난감 링크예요 🐾\n👉 https://link.coupang.com/a/jhGMUCMa0y\n\n(이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.)"
-   }
-  ]
+  "items": []
  }
 };
 const norm = s => (s || "").toLowerCase().replace(/[\s'"‘’“”#.,!?~]/g, "");
