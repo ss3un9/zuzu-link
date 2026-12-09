@@ -5,6 +5,7 @@ const DATA = {
  "pet": {
   "page": "https://pets.ddalkkagi.click/pet/",
   "fallback": "찾으시는 상품은 프로필 링크에 모두 모여 있어요 🐾\n상품 이름이나 번호로 검색해 보세요 👉 https://pets.ddalkkagi.click/pet/",
+  "fallback_card": "찾으시는 상품은 프로필 링크에 모두 모여 있어요 🐾\n아래 버튼을 눌러 상품 이름이나 번호로 검색해 보세요",
   "items": [
    {
     "keyword": "공놀이",
@@ -12,6 +13,7 @@ const DATA = {
     "link": "https://link.coupang.com/a/jkNo4w0k2e",
     "no": "03",
     "message": "요청하신 강아지 공 던지는 기계 (3세대 전문 저소음 버전) 링크예요 🐾\n👉 https://link.coupang.com/a/jkNo4w0k2e\n\n(이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.)",
+    "card": "요청하신 강아지 공 던지는 기계 (3세대 전문 저소음 버전) 링크예요 🐾\n아래 버튼을 눌러 확인해 주세요\n\n(이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.)",
     "media": "18145176466700937",
     "code": "Dgt61gdo8Kl",
     "marks": [
@@ -27,6 +29,7 @@ const DATA = {
     "link": "https://link.coupang.com/a/ji8GJfDJZs",
     "no": "02",
     "message": "요청하신 고양이 꼬리잡기 자동 장난감 링크예요 🐾\n👉 https://link.coupang.com/a/ji8GJfDJZs\n\n(이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.)",
+    "card": "요청하신 고양이 꼬리잡기 자동 장난감 링크예요 🐾\n아래 버튼을 눌러 확인해 주세요\n\n(이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.)",
     "media": "17996261421075691",
     "code": "Dgr1g1ZI0Ne",
     "marks": [
@@ -42,6 +45,7 @@ const DATA = {
     "link": "https://link.coupang.com/a/jhGMUCMa0y",
     "no": "01",
     "message": "요청하신 3D 빔프로젝터 장난감 링크예요 🐾\n👉 https://link.coupang.com/a/jhGMUCMa0y\n\n(이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.)",
+    "card": "요청하신 3D 빔프로젝터 장난감 링크예요 🐾\n아래 버튼을 눌러 확인해 주세요\n\n(이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.)",
     "media": "18124626742968402",
     "code": "DgrSwQKo0BW",
     "marks": [
@@ -100,7 +104,7 @@ async function dmLink(request, url) {
     if (best) by = "caption";
   }
   const body = best
-    ? { found: true, by, link: best.link, title: best.title, keyword: best.keyword, no: best.no, message: best.message }
-    : { found: false, by: "", link: acc.page, title: "", keyword: "", no: "", message: acc.fallback };
+    ? { found: true, by, link: best.link, title: best.title, keyword: best.keyword, no: best.no, message: best.message, card: best.card }
+    : { found: false, by: "", link: acc.page, title: "", keyword: "", no: "", message: acc.fallback, card: acc.fallback_card };
   return Response.json(body, { headers: { "cache-control": "no-store", "access-control-allow-origin": "*" } });
 }
