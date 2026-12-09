@@ -102,5 +102,6 @@ async function dmLink(request, url) {
   const body = best
     ? { found: true, by, link: best.link, title: best.title, keyword: best.keyword, no: best.no, message: best.message }
     : { found: false, by: "", link: acc.page, title: "", keyword: "", no: "", message: acc.fallback };
-  return Response.json(body, { headers: { "cache-control": "no-store", "access-control-allow-origin": "*" } });
+  // not found -> 404 so Inrō takes the HTTP step's failure branch (the bio page link card)
+  return Response.json(body, { status: best ? 200 : 404, headers: { "cache-control": "no-store", "access-control-allow-origin": "*" } });
 }
