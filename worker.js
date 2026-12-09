@@ -68,12 +68,19 @@ async function dmLink(request, url) {
   let comment = q("comment"), account = q("account"), post = q("post") || q("media_id") || q("post_url");
   let caption = q("caption");
   if (request.method === "POST") {
-    try {
-      const b = await request.json();
+    const raw = await request.text();
+    let b = {};
+    try { b = JSON.parse(raw); } catch (e) {  // Inrō pastes {{trigger.media_caption}} unescaped: newlines/quotes break the JSON
+      try { b = JSON.parse(raw.replace(/[\r\n\t]+/g, " ")); } catch (e2) {
+        const m = raw.match(/"account"\s*:\s*"([^"]*)"/);
+        b = { caption: raw, account: m ? m[1] : "" };  // matching only needs the caption text somewhere in the body
+      }
+    }
+    if (b && typeof b === "object") {
       comment = b.comment || comment; account = b.account || account;
       post = b.post || b.media_id || b.post_id || b.post_url || b.permalink || post;
       caption = b.caption || b.media_caption || caption;
-    } catch (e) {}
+    }
   }
   const acc = DATA[account] || DATA[Object.keys(DATA)[0]];
   if (!acc) return Response.json({ found: false }, { status: 404 });
