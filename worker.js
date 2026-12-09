@@ -4,7 +4,7 @@
 const DATA = {
  "pet": {
   "page": "https://pets.ddalkkagi.click/pet/",
-  "fallback": "찾으시는 상품은 프로필 링크에서 검색해 보세요 👉 https://pets.ddalkkagi.click/pet/",
+  "fallback": "찾으시는 상품은 프로필 링크에 모두 모여 있어요 🐾\n상품 이름이나 번호로 검색해 보세요 👉 https://pets.ddalkkagi.click/pet/",
   "items": [
    {
     "keyword": "공놀이",
