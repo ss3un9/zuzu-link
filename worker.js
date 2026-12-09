@@ -6,6 +6,13 @@ const DATA = {
   "fallback": "찾으시는 상품은 프로필 링크에서 검색해 보세요 👉 https://pets.ddalkkagi.click/pet/",
   "items": [
    {
+    "keyword": "공놀이",
+    "title": "강아지 공 던지는 기계 (3세대 전문 저소음 버전)",
+    "link": "https://link.coupang.com/a/jkNo4w0k2e",
+    "no": "03",
+    "message": "요청하신 강아지 공 던지는 기계 (3세대 전문 저소음 버전) 링크예요 🐾\n👉 https://link.coupang.com/a/jkNo4w0k2e\n\n(이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.)"
+   },
+   {
     "keyword": "꼬리",
     "title": "고양이 꼬리잡기 자동 장난감",
     "link": "https://link.coupang.com/a/ji8GJfDJZs",
